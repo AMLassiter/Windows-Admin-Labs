@@ -14,6 +14,7 @@ Document a complete Windows post-installation setup as a technician would for a 
 3. Scroll down and click About.
 ![image alt](https://github.com/AMLassiter/windows-admin-labs/blob/abd6a20a0d2ce8b689ec3004989a88e5560b500f/WPIC%20Step%201.png) 
 4. Click the Rename this PC button.
-5. Enter a descriptive hostname following a naming convention (e.g., WS-LASSITER-01).
-6. Click Next, then choose Restart later.
-7. Screenshot: Capture the rename dialog showing the new hostname and the confirmation message.
+![image alt]
+6. Enter a descriptive hostname following a naming convention (e.g., WS-LASSITER-01).
+7. Click Next, then choose Restart later.
+8. Screenshot: Capture the rename dialog showing the new hostname and the confirmation message.
