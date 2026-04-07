@@ -19,5 +19,7 @@ Document a complete Windows post-installation setup as a technician would for a 
 ![image alt](https://github.com/AMLassiter/windows-admin-labs/blob/05cf199ab42428e891970ac39b421c3e293eb51c/WPIC%20Step%201.2.png)
 
 7. Click Next, then choose Restart later.
-![image alt]
+![image alt](https://github.com/AMLassiter/windows-admin-labs/blob/c51200b3791c0eb1732e2ef5a2f3cd3d5bb0e5e9/WPIC%20Step%201.3.png)
+
 9. Screenshot: Capture the rename dialog showing the new hostname and the confirmation message.
+10. 
