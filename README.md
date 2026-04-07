@@ -22,4 +22,4 @@ Document a complete Windows post-installation setup as a technician would for a 
 ![image alt](https://github.com/AMLassiter/windows-admin-labs/blob/c51200b3791c0eb1732e2ef5a2f3cd3d5bb0e5e9/WPIC%20Step%201.3.png)
 
 9. Screenshot: Capture the rename dialog showing the new hostname and the confirmation message.
-10. 
+![image alt](https://github.com/AMLassiter/windows-admin-labs/blob/3e0996b20f2b344920ec1e370d3ef39e1b9ffc87/WPIC%20Step%201%20Final.png) 
