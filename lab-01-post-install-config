@@ -10,7 +10,7 @@
 1. Click the Start button and open Settings (gear icon).
 2. In the left sidebar, click System.
 3. Scroll down and click About.
-![image alt](https://github.com/AMLassiter/windows-admin-labs/blob/abd6a20a0d2ce8b689ec3004989a88e5560b500f/WPIC%20Step%201.png)
+![image alt](https://github.com/AMLassiter/windows-admin-labs/blob/abd6a20a0d2ce8b689ec3004989a88e5560b500f/WPIC%20Step%201.png) 
 4. Click the Rename this PC button.
 5. Enter a descriptive hostname following a naming convention (e.g., WS-LASSITER-01).
 6. Click Next, then choose Restart later.
